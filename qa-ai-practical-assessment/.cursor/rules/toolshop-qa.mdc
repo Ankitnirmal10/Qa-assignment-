@@ -1,0 +1,14 @@
+---
+description: Prism Playwright Toolshop QA conventions for this assessment
+alwaysApply: true
+---
+
+# Toolshop QA Assessment Rules
+
+- Keep Core at 5–8 tests per tier (manual / UI / API). Prefer exactly 6.
+- Tag titles with `@Smoke` or `@Regression`. Do not invent extra tag systems.
+- UI invoice flow: click **Confirm twice** before asserting My Invoices.
+- Structure automation under `PrismStructure/` with `pages/*Page.js` and `api/*Api.js`.
+- Never commit secrets, real tokens, or `.env` files. Use generated demo users only.
+- Prefer iterative small commits; do not squash the whole assessment into one commit.
+- Record meaningful AI prompt summaries under `ai-prompts/` after each focused chat.

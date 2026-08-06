@@ -1,0 +1,7 @@
+TC_ID,AC,Module,Type,Priority,Title,Steps,Expected,Automation
+TC-M-01,AC1,Auth,Positive,Smoke,Valid registration login and profile,"1. Open Toolshop register page 2. Submit valid unique user details 3. Log in with same credentials 4. Open profile/account","User is registered, logged in, and profile shows matching name/email",UI+API
+TC-M-02,AC1,Auth,Negative,Regression,Login with invalid password,"1. Use a registered or known email 2. Enter incorrect password 3. Submit login","Login fails with validation/error message; user not authenticated",UI+API
+TC-M-03,AC2,Cart,Positive,Smoke,Browse products and add to cart,"1. Browse product list 2. Open a product 3. Add to cart 4. Open cart","Selected product appears in cart with expected quantity",UI+API
+TC-M-04,AC2,Cart,Edge,Regression,Update cart quantity for multiple items,"1. Add two products to cart 2. Increase quantity on one line 3. Recalculate/view cart","Cart shows updated quantities and line totals for both items",UI+API
+TC-M-05,AC2,Checkout,Positive,Smoke,COD checkout with double Confirm and invoice,"1. Login 2. Add product to cart 3. Checkout with billing details 4. Select Cash on Delivery 5. Press Confirm twice 6. Open My Invoices","Order succeeds after second Confirm; invoice is listed under My Invoices",UI+API
+TC-M-06,AC2,Checkout,Negative,Regression,Checkout blocked for empty or invalid cart,"1. Attempt checkout with empty cart OR submit invoice/API with invalid cart_id 2. Observe UI/API response","Checkout/invoice creation is rejected; no successful invoice generated",UI+API

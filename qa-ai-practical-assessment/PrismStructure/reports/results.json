@@ -1,0 +1,355 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\Ankit Nirmal\\Desktop\\test\\qa-ai-practical-assessment\\PrismStructure\\playwright.config.js",
+    "rootDir": "C:/Users/Ankit Nirmal/Desktop/test/qa-ai-practical-assessment/PrismStructure/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 15000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/Ankit Nirmal/Desktop/test/qa-ai-practical-assessment/PrismStructure/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "ui-chromium",
+        "name": "ui-chromium",
+        "testDir": "C:/Users/Ankit Nirmal/Desktop/test/qa-ai-practical-assessment/PrismStructure/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/ui\\/.*\\.spec\\.js/"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/Users/Ankit Nirmal/Desktop/test/qa-ai-practical-assessment/PrismStructure/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "api-chromium",
+        "name": "api-chromium",
+        "testDir": "C:/Users/Ankit Nirmal/Desktop/test/qa-ai-practical-assessment/PrismStructure/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/api\\/.*\\.spec\\.js/"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "version": "1.49.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui\\auth-checkout.spec.js",
+      "file": "ui/auth-checkout.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UI — Auth & Checkout",
+          "file": "ui/auth-checkout.spec.js",
+          "line": 13,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-UI-01 @Smoke valid registration login and profile",
+              "ok": true,
+              "tags": [
+                "Smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "failed",
+                      "duration": 25076,
+                      "error": {
+                        "message": "TimeoutError: locator.fill: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-test=\"first-name\"]')\u001b[22m\n",
+                        "stack": "TimeoutError: locator.fill: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-test=\"first-name\"]')\u001b[22m\n\n    at RegisterPage.register (C:\\Users\\Ankit Nirmal\\Desktop\\test\\qa-ai-practical-assessment\\PrismStructure\\pages\\RegisterPage.js:30:26)\n    at C:\\Users\\Ankit Nirmal\\Desktop\\test\\qa-ai-practical-assessment\\PrismStructure\\tests\\ui\\auth-checkout.spec.js:21:20",
+                        "location": {
+                          "file": "C:\\Users\\Ankit Nirmal\\Desktop\\test\\qa-ai-practical-assessment\\PrismStructure\\pages\\RegisterPage.js",
+                          "column": 26,
+                          "line": 30
+                        },
+                        "snippet": "   at ..\\pages\\RegisterPage.js:30\n\n  28 |    */\n  29 |   async register(user) {\n> 30 |     await this.firstName.fill(user.first_name);\n     |                          ^\n  31 |     await this.lastName.fill(user.last_name);\n  32 |\n  33 |     // Angular date control often needs value set via JS for reliable validation"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Ankit Nirmal\\Desktop\\test\\qa-ai-practical-assessment\\PrismStructure\\pages\\RegisterPage.js",
+                            "column": 26,
+                            "line": 30
+                          },
+                          "message": "TimeoutError: locator.fill: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-test=\"first-name\"]')\u001b[22m\n\n\n   at ..\\pages\\RegisterPage.js:30\n\n  28 |    */\n  29 |   async register(user) {\n> 30 |     await this.firstName.fill(user.first_name);\n     |                          ^\n  31 |     await this.lastName.fill(user.last_name);\n  32 |\n  33 |     // Angular date control often needs value set via JS for reliable validation\n    at RegisterPage.register (C:\\Users\\Ankit Nirmal\\Desktop\\test\\qa-ai-practical-assessment\\PrismStructure\\pages\\RegisterPage.js:30:26)\n    at C:\\Users\\Ankit Nirmal\\Desktop\\test\\qa-ai-practical-assessment\\PrismStructure\\tests\\ui\\auth-checkout.spec.js:21:20"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T12:12:38.175Z",
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Ankit Nirmal\\Desktop\\test\\qa-ai-practical-assessment\\PrismStructure\\test-results\\ui-auth-checkout-UI-—-Auth-a055f-istration-login-and-profile-ui-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Ankit Nirmal\\Desktop\\test\\qa-ai-practical-assessment\\PrismStructure\\test-results\\ui-auth-checkout-UI-—-Auth-a055f-istration-login-and-profile-ui-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Ankit Nirmal\\Desktop\\test\\qa-ai-practical-assessment\\PrismStructure\\pages\\RegisterPage.js",
+                        "column": 26,
+                        "line": 30
+                      }
+                    },
+                    {
+                      "workerIndex": 1,
+                      "status": "passed",
+                      "duration": 8165,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-08-06T12:13:04.133Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "flaky"
+                }
+              ],
+              "id": "fe0a7d07408e71ca9014-51728514eed45c129003",
+              "file": "ui/auth-checkout.spec.js",
+              "line": 14,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-02 @Regression login with invalid password shows error",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "status": "passed",
+                      "duration": 7343,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T12:13:12.454Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe0a7d07408e71ca9014-595348267c240a9a83ef",
+              "file": "ui/auth-checkout.spec.js",
+              "line": 30,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-03 @Smoke browse product add to cart and verify",
+              "ok": true,
+              "tags": [
+                "Smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "status": "passed",
+                      "duration": 10396,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T12:13:19.803Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe0a7d07408e71ca9014-0fdb5f3c29ad9d416809",
+              "file": "ui/auth-checkout.spec.js",
+              "line": 40,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-04 @Regression add multiple products and update quantity",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "status": "passed",
+                      "duration": 13293,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T12:13:30.204Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe0a7d07408e71ca9014-d88b839bbcae890ffb21",
+              "file": "ui/auth-checkout.spec.js",
+              "line": 54,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-05 @Smoke COD checkout double Confirm and My Invoices",
+              "ok": true,
+              "tags": [
+                "Smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "status": "passed",
+                      "duration": 23504,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T12:13:43.504Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe0a7d07408e71ca9014-ac9551256c10bbcbdfde",
+              "file": "ui/auth-checkout.spec.js",
+              "line": 78,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-06 @Regression empty cart cannot complete checkout",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui-chromium",
+                  "projectName": "ui-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "status": "passed",
+                      "duration": 7260,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T12:14:07.015Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe0a7d07408e71ca9014-a7ad0ec202428cd56cde",
+              "file": "ui/auth-checkout.spec.js",
+              "line": 113,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-08-06T12:12:37.359Z",
+    "duration": 97048.73300000001,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 1
+  }
+}

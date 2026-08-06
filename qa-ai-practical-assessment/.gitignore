@@ -1,0 +1,20 @@
+node_modules/
+PrismStructure/node_modules/
+PrismStructure/test-results/
+PrismStructure/playwright-report/
+PrismStructure/blob-report/
+PrismStructure/.auth/
+PrismStructure/scripts/probe-api.js
+PrismStructure/scripts/probe-api2.js
+PrismStructure/scripts/probe-api3.js
+PrismStructure/scripts/debug-register.js
+PrismStructure/scripts/debug-checkout.js
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db
+# Keep committed evidence; ignore ephemeral local report regenerations outside evidence
+PrismStructure/reports/html/
+PrismStructure/reports/trace/
+

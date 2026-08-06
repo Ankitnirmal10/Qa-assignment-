@@ -1,0 +1,90 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\Ankit Nirmal\\Desktop\\test\\qa-ai-practical-assessment\\PrismStructure\\playwright.config.js",
+    "rootDir": "C:/Users/Ankit Nirmal/Desktop/test/qa-ai-practical-assessment/PrismStructure/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 15000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/Ankit Nirmal/Desktop/test/qa-ai-practical-assessment/PrismStructure/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "ui-chromium",
+        "name": "ui-chromium",
+        "testDir": "C:/Users/Ankit Nirmal/Desktop/test/qa-ai-practical-assessment/PrismStructure/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/ui\\/.*\\.spec\\.js/"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/Users/Ankit Nirmal/Desktop/test/qa-ai-practical-assessment/PrismStructure/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "api-chromium",
+        "name": "api-chromium",
+        "testDir": "C:/Users/Ankit Nirmal/Desktop/test/qa-ai-practical-assessment/PrismStructure/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/api\\/.*\\.spec\\.js/"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "version": "1.49.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [],
+  "errors": [
+    {
+      "message": "Error: No tests found",
+      "stack": "Error: No tests found"
+    }
+  ],
+  "stats": {
+    "startTime": "2026-08-04T11:31:27.145Z",
+    "duration": 61.274,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
